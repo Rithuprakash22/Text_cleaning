@@ -1,0 +1,101 @@
+review_id,review,cleaned_review,words_before,words_after
+1,OMG!!! I can't believe how amazing this product is! 😍 #awesome,omg cannot believe amazing product awesome,11,6
+2,I don't recommend this product. It wasn't good at all.,recommend product good,10,3
+3,I'm loving this product!!! It's so good and easy to use.,loving product good easy use,11,5
+4,"The quality is excellent, and I'm very happy with my purchase.",quality excellent happy purchase,11,4
+5,"This product arrived late, but the quality was actually good.",product arrived late quality actually good,10,6
+6,I can't say enough good things about this item. It's fantastic!,cannot say enough good things item fantastic,11,7
+7,The product broke after two days. I wasn't expecting this.,product broke two days expecting,10,5
+8,Really happy with the performance. It works exactly as described.,really happy performance works exactly described,10,6
+9,"I'm not satisfied with the packaging, but the product is okay.",satisfied packaging product okay,11,4
+10,This is the best purchase I've made this month!!!,best purchase made month,9,4
+11,I wouldn't buy this again because the quality wasn't good.,would buy quality good,10,4
+12,Amazing value for money. I'm completely satisfied.,amazing value money completely satisfied,7,5
+13,The delivery was quick and the product looks great.,delivery quick product looks great,9,5
+14,I don't like the material. It feels cheap and weak.,like material feels cheap weak,10,5
+15,"It's very easy to use, and I can't complain about the price.",easy use cannot complain price,12,5
+16,"The product isn't perfect, but it works well for me.",product perfect works well,10,4
+17,I'm impressed with the quality and the fast delivery.,impressed quality fast delivery,9,4
+18,This item was damaged when it arrived. Very disappointing!,item damaged arrived disappointing,9,4
+19,"I love the design, but the battery doesn't last long.",love design battery last long,10,5
+20,"The instructions weren't clear, so I couldn't use it properly.",instructions clear could use properly,10,5
+21,Great product!!! I definitely recommend it to everyone.,great product definitely recommend everyone,8,5
+22,I didn't expect such good quality at this price.,expect good quality price,9,4
+23,"The product is okay, but I've seen better options.",product okay seen better options,9,5
+24,I'm happy with the purchase and would buy it again.,happy purchase would buy,10,4
+25,It doesn't work as advertised. I want a refund.,work advertised want refund,9,4
+26,The color is beautiful and the product feels premium.,color beautiful product feels premium,9,5
+27,I can't believe how fast the delivery was!,cannot believe fast delivery,8,4
+28,This wasn't worth the money. The quality is poor.,worth money quality poor,9,4
+29,Very comfortable and easy to use. I'm loving it.,comfortable easy use loving,9,4
+30,The customer service was helpful and solved my problem quickly.,customer service helpful solved problem quickly,10,6
+31,I don't think this product is reliable enough for daily use.,think product reliable enough daily use,11,6
+32,Excellent product! It's exactly what I needed.,excellent product exactly needed,7,4
+33,"The size wasn't right, but everything else was good.",size right everything else good,9,5
+34,I'm not happy with the packaging. It was badly damaged.,happy packaging badly damaged,10,4
+35,This product works perfectly and looks amazing.,product works perfectly looks amazing,7,5
+36,I couldn't be happier with this purchase!,could happier purchase,7,3
+37,The battery life is terrible. It doesn't last even a day.,battery life terrible last even day,11,6
+38,Good product for the price. I would recommend it.,good product price would recommend,9,5
+39,"I wasn't expecting much, but this product surprised me.",expecting much product surprised,9,4
+40,The quality isn't as good as I expected.,quality good expected,8,3
+41,"Fast delivery, nice packaging, and excellent product.",fast delivery nice packaging excellent product,7,6
+42,I'm really disappointed because the item stopped working.,really disappointed item stopped working,8,5
+43,This is an amazing product and I'm very satisfied.,amazing product satisfied,9,3
+44,"The design is nice, but the buttons aren't easy to use.",design nice buttons easy use,11,5
+45,I don't recommend buying this. It feels cheaply made.,recommend buying feels cheaply made,9,5
+46,Everything was perfect! Great product and great service.,everything perfect great product great service,8,6
+47,The product arrived earlier than expected and works well.,product arrived earlier expected works well,9,6
+48,"I'm not sure about the durability, but it works for now.",sure durability works,11,3
+49,I love this item!!! It has made my daily routine easier.,love item made daily routine easier,11,6
+50,The price is reasonable and the quality is excellent.,price reasonable quality excellent,9,4
+51,"It wasn't what I expected, but it is still useful.",expected still useful,10,3
+52,I can't recommend this product enough. It's fantastic!,cannot recommend product enough fantastic,8,5
+53,"The delivery package was damaged, but the item was fine.",delivery package damaged item fine,10,5
+54,This product doesn't work properly and I'm very unhappy.,product work properly unhappy,9,4
+55,I'm happy with the features and the overall quality.,happy features overall quality,9,4
+56,"The setup was difficult, but now it works perfectly.",setup difficult works perfectly,9,4
+57,I don't like the design. It looks different from the picture.,like design looks different picture,11,5
+58,Very good quality and excellent performance!,good quality excellent performance,6,4
+59,I wasn't satisfied with the customer service.,satisfied customer service,7,3
+60,This is a great product for students and professionals.,great product students professionals,9,4
+61,The item is lightweight and very convenient to carry.,item lightweight convenient carry,9,4
+62,"It doesn't feel durable, so I'm worried it won't last.",feel durable worried last,10,4
+63,I'm extremely happy with this purchase. Five stars!,extremely happy purchase five stars,8,5
+64,The product was delivered on time and safely packed.,product delivered time safely packed,9,5
+65,I can't believe I waited so long to buy this!,cannot believe waited long buy,10,5
+66,"The quality is average, but the price is affordable.",quality average price affordable,9,4
+67,I wouldn't recommend this because it stopped working quickly.,would recommend stopped working quickly,9,5
+68,The product looks beautiful and works better than expected.,product looks beautiful works better expected,9,6
+69,I'm loving the simple design and easy controls.,loving simple design easy controls,8,5
+70,The instructions are confusing and the setup isn't easy.,instructions confusing setup easy,9,4
+71,"Good value for money, and the delivery was fast.",good value money delivery fast,9,5
+72,"I didn't like the product at first, but now I use it every day.",like product first use every day,14,6
+73,This is exactly what I wanted. I'm very satisfied!,exactly wanted satisfied,9,3
+74,The material is poor and the product feels uncomfortable.,material poor product feels uncomfortable,9,5
+75,I recommend this to anyone looking for a reliable product.,recommend anyone looking reliable product,10,5
+76,It arrived late and the box was damaged.,arrived late box damaged,8,4
+77,I'm impressed by the quality for such a low price.,impressed quality low price,10,4
+78,"The product isn't bad, but it could be improved.",product bad could improved,9,4
+79,Excellent service! The team helped me immediately.,excellent service team helped immediately,7,5
+80,I don't think the product is worth the price.,think product worth price,9,4
+81,The performance is great and the design is stylish.,performance great design stylish,9,4
+82,I can't use this product because the instructions are missing.,cannot use product instructions missing,10,5
+83,Really good purchase. I'm happy with everything.,really good purchase happy everything,7,5
+84,The battery doesn't charge properly and I'm disappointed.,battery charge properly disappointed,8,4
+85,I love the product and would definitely purchase it again.,love product would definitely purchase,10,5
+86,"The delivery was slow, but the product quality was good.",delivery slow product quality good,10,5
+87,This item is not useful for me. I regret buying it.,item useful regret buying,11,4
+88,Very happy with the quality and performance.,happy quality performance,7,3
+89,I'm not impressed with the product. It feels cheap.,impressed product feels cheap,9,4
+90,The product arrived safely and works perfectly.,product arrived safely works perfectly,7,5
+91,I can't complain about this purchase. It's excellent!,cannot complain purchase excellent,8,4
+92,"The size is smaller than expected, but the quality is nice.",size smaller expected quality nice,11,5
+93,I don't recommend it because the product has several problems.,recommend product several problems,10,4
+94,Amazing quality!!! I'm very happy with this product.,amazing quality happy product,8,4
+95,The customer support wasn't helpful and my issue remains.,customer support helpful issue remains,9,5
+96,It's easy to use and performs really well.,easy use performs really well,8,5
+97,"I wasn't sure about buying it, but I'm glad I did.",sure buying glad,11,3
+98,Poor quality and disappointing performance. I won't buy again.,poor quality disappointing performance buy,9,5
+99,Great product at a great price. I highly recommend it.,great product great price highly recommend,10,6
+100,I'm completely satisfied and would definitely recommend this.,completely satisfied would definitely recommend,8,5
